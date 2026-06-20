@@ -1,0 +1,71 @@
+/* ================================================================
+   简历编辑器 - 全局样式
+   ================================================================ */
+
+/* ---- CSS Reset ---- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont,
+    'Segoe UI', Roboto, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #333;
+  background: #f0f2f5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ---- 滚动条美化 ---- */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1a1;
+}
+
+/* ---- Quill 编辑器样式覆盖 ---- */
+.ql-editor {
+  padding: 8px !important;
+  font-size: inherit;
+  font-family: inherit;
+  line-height: inherit;
+  min-height: 60px;
+}
+.ql-editor.ql-blank::before {
+  font-style: italic;
+  color: #aaa;
+}
+
+/* ---- 选中文本颜色 ---- */
+::selection {
+  background: #cce5ff;
+  color: inherit;
+}
+
+/* ---- 通用按钮 Reset ---- */
+button {
+  font-family: inherit;
+}
+
+/* ---- CDK 全局覆盖 ---- */
+.cdk-drag-preview {
+  box-sizing: border-box;
+  border-radius: 6px;
+}
